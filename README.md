@@ -51,15 +51,7 @@ reads/writes ──► /dev/ublkbN (UBLK + io_uring)
 
 <div align="center">
 
-<a href="https://rust-lang.org"><img src="https://skillicons.dev/icons?i=rust" height="42"/></a>
-<a href="#"><img src="https://skillicons.dev/icons?i=c" height="42"/></a>
-<a href="#"><img src="https://skillicons.dev/icons?i=asm" height="42"/></a>
-<a href="#"><img src="https://skillicons.dev/icons?i=ghidra" height="42"/></a>
-<a href="https://kernel.org"><img src="https://skillicons.dev/icons?i=linux" height="42"/></a>
-<a href="https://git-scm.com"><img src="https://skillicons.dev/icons?i=git" height="42"/></a>
-<a href="https://github.com"><img src="https://skillicons.dev/icons?i=github" height="42"/></a>
-<a href="#"><img src="https://skillicons.dev/icons?i=bash" height="42"/></a>
-<a href="#"><img src="https://skillicons.dev/icons?i=vim" height="42"/></a>
+<img src="https://skillicons.dev/icons?i=rust,c,asm,ghidra,linux,git,github,bash,vim&perline=9" height="46"/>
 
 </div>
 
@@ -79,9 +71,10 @@ reads/writes ──► /dev/ublkbN (UBLK + io_uring)
 
 <div align="center">
 
-<img src="https://github-readme-stats-sigma-five.vercel.app/api?username=odragood&show_icons=true&hide_border=true&theme=transparent&count_private=true&t=1" height="150"/>
-<img src="https://streak-stats.demolab.com?user=odragood&hide_border=true&background=FFFFFF00&ring=2A5298&fire=E8590C&t=1" height="150"/>
-<img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=odragood&layout=compact&hide_border=true&theme=transparent&t=1" height="150"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=odragood&theme=transparent" height="150"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=odragood&theme=transparent" height="150"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=odragood&theme=transparent" height="150"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=odragood&theme=transparent" height="150"/>
 
 </div>
 
