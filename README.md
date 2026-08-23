@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3c72,100:2a5298&height=180&section=header&text=OdraGood&fontSize=60&fontColor=ffffff&animation=fadeIn" width="100%"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1300&color=2A5298&center=true&vLine=false&width=880&lines=Rust+systems+developer;C+%C2%B7+Assembly+x86-64+%C2%B7+MIPS+%C2%B7+Ghidra;Storage+tiering+%26+io_uring+data+paths;Making+HDDs+feel+like+SSDs)](https://github.com/odragood/OdraHDX)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1300&color=2A5298&center=true&vLine=false&width=880&lines=Rust+systems+developer;Low-level+programming;C+%C2%B7+Assembly+x86-64+%C2%B7+MIPS;Reverse+engineering+with+Ghidra)
 
 [![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-OdraGood-yellow?style=for-the-badge&logo=buymeacoffee)](https://buymeacoffee.com/odragood)
 
@@ -14,35 +14,9 @@ Systems developer focused on **low-level software and storage performance**.
 From Rust engines down to C and Assembly — I like understanding (and
 optimizing) every layer between the CPU and the spinning platters.
 
-- 🔭 Currently: **[OdraHDX](https://github.com/odragood/OdraHDX)** — a hybrid storage tiering engine in Rust
+- 🔭 Building systems software in Rust
 - ⚡ Obsessed with: io_uring data paths, crash-safe journals, reverse engineering in Ghidra
 - 🎮 Validated the hard way: daily gaming on a tiered HDD, zero stalls
-
----
-
-## 🌟 Featured project
-
-### [OdraHDX](https://github.com/odragood/OdraHDX)
-
-> Hybrid storage tiering engine in Rust — SSD-class speed for large HDDs.
-
-[![Version](https://img.shields.io/badge/version-1.0.0-blue)](https://github.com/odragood/OdraHDX)
-[![Tests](https://img.shields.io/badge/tests-62%20passing-brightgreen)](https://github.com/odragood/OdraHDX)
-[![License: MIT OR Apache-2.0](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue)](https://github.com/odragood/OdraHDX)
-
-| | |
-|---|---|
-| 🔥 **Crash-proven** | SIGKILL mid-write → full journal replay (6154 records), zero loss |
-| ⚡ **Faster than raw HDD** | +23% sequential reads even with a cold cache |
-| 🧠 **Workload-aware** | auto-tuning prefetch · stream bypass · hot-set protection |
-| 💾 **Hot restore** | entire cache index back instantly at every boot |
-
-```text
-reads/writes ──► /dev/ublkbN (UBLK + io_uring)
-                    │
-        SSD fast tier ◄── journal (group commit) ──► HDD backing
-        LRU + pinning        one fsync per batch       sequential drains
-```
 
 ---
 
@@ -82,7 +56,7 @@ reads/writes ──► /dev/ublkbN (UBLK + io_uring)
 
 <div align="center">
 
-⭐ Star [OdraHDX](https://github.com/odragood/OdraHDX) if low-level systems sound like your kind of project
+Thanks for stopping by ✨
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3c72,100:2a5298&height=120&section=footer" width="100%"/>
 
