@@ -51,15 +51,16 @@ reads/writes ──► /dev/ublkbN (UBLK + io_uring)
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=rust,c,asm,ghidra,linux,git,github,bash,vim&perline=9" height="46"/>
+<img src="https://skillicons.dev/icons?i=rust,c,linux,git,github,bash,vim&perline=7" height="46"/>
+
+![Assembly x86-64](https://img.shields.io/badge/Assembly-x86--64-6E4C13?style=for-the-badge)
+![MIPS](https://img.shields.io/badge/MIPS-assembly-00597C?style=for-the-badge)
+![Ghidra](https://img.shields.io/badge/Ghidra-reverse%20engineering-CF143C?style=for-the-badge&logo=ghidra&logoColor=white)
 
 </div>
 
 ### 🔬 Low-level & reverse engineering
 
-![Assembly x86-64](https://img.shields.io/badge/Assembly-x86--64-6E4C13?style=flat-square&logoColor=white)
-![MIPS](https://img.shields.io/badge/MIPS-assembly-00597C?style=flat-square)
-![Ghidra](https://img.shields.io/badge/Ghidra-reverse%20engineering-CF143C?style=flat-square)
 ![Binary analysis](https://img.shields.io/badge/binary-analysis-4B0082?style=flat-square)
 ![ELF](https://img.shields.io/badge/ELF-format-F2C14E?style=flat-square)
 ![io_uring](https://img.shields.io/badge/io__uring-kernel%20async-333333?style=flat-square)
