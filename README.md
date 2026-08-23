@@ -29,7 +29,6 @@ optimizing) every layer between the CPU and the spinning platters.
 [![Version](https://img.shields.io/badge/version-1.0.0-blue)](https://github.com/odragood/OdraHDX)
 [![Tests](https://img.shields.io/badge/tests-62%20passing-brightgreen)](https://github.com/odragood/OdraHDX)
 [![License: MIT OR Apache-2.0](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue)](https://github.com/odragood/OdraHDX)
-[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-yellow?logo=buymeacoffee)](https://buymeacoffee.com/odragood)
 
 | | |
 |---|---|
@@ -84,8 +83,6 @@ reads/writes ──► /dev/ublkbN (UBLK + io_uring)
 <div align="center">
 
 ⭐ Star [OdraHDX](https://github.com/odragood/OdraHDX) if low-level systems sound like your kind of project
-
-☕ [buymeacoffee.com/odragood](https://buymeacoffee.com/odragood)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3c72,100:2a5298&height=120&section=footer" width="100%"/>
 
