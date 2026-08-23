@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3c72,100:2a5298&height=180&section=header&text=OdraGood&fontSize=60&fontColor=ffffff&animation=fadeIn" width="100%"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&pause=1200&color=2A5298&center=true&vLine=false&w=640&lines=Rust+systems+developer;Low-level+programming+%C2%B7+C+%C2%B7+Assembly+%C2%B7+MIPS;Reverse+engineering+with+Ghidra;Storage+tiering+%26+io_uring+data+paths)](https://github.com/odragood/OdraHDX)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1300&color=2A5298&center=true&vLine=false&width=880&lines=Rust+systems+developer;C+%C2%B7+Assembly+x86-64+%C2%B7+MIPS+%C2%B7+Ghidra;Storage+tiering+%26+io_uring+data+paths;Making+HDDs+feel+like+SSDs)](https://github.com/odragood/OdraHDX)
 
 [![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-OdraGood-yellow?style=for-the-badge&logo=buymeacoffee)](https://buymeacoffee.com/odragood)
 
